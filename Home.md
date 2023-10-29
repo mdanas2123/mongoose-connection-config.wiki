@@ -1,1 +1,4 @@
- mongoose.connect(process.env.MONGO_CONNECTION_URL, { useNewUrlParser: true, useCreateIndex:true, useUnifiedTopology: true, useFindAndModify : true });
+   mongoose.connect(process.env.MONGO_CONNECTION_URL, {
+        useNewUrlParser: true,
+        useUnifiedTopology: true
+    });
